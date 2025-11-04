@@ -15,7 +15,9 @@
     <nav id="nav" style="position: relative; top: 0; left: 0; bottom: auto; right: auto; width: 100%;">
       <div class="navbar">
         <div class="brand"><a href="/#welcome">Landon <span>Hotel</span></a></div>
+        <!--Task B1.B-->
         <div class="brand">{{message}}</div>
+        <!-- -->
       </div><!-- navbar -->
     </nav>
   </div>
@@ -76,7 +78,11 @@
                 </td>
                 <td>
                   <strong>Room #: {{room.roomNumber}}</strong><br/>
-                  <strong>Price: ${{room.price}}</strong>
+                  <strong>Price: ${{room.price}}</strong><br>
+                  <!--Task B2-->
+                  <strong>Price: CA${{room.price}}</strong><br>
+                  <strong>Price: EUR€{{room.price}}</strong>
+                  <!-- -->
                 </td>
                 <td>
                   <button type="submit" class="btn btn-primary" (click)="reserveRoom(room.id)">Reserve</button>

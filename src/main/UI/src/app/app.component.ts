@@ -28,11 +28,13 @@ export class AppComponent implements OnInit {
 
   // Task B1.B
   message!: string;
+  //
 
   // Task B1.B
   getWelcomeMessage(): Observable<string[]> {
     return this.httpClient.get<string[]>(this.baseURL + '/api/WelcomeMessage.java');
   }
+  //
 
   ngOnInit() {
 
@@ -43,6 +45,7 @@ export class AppComponent implements OnInit {
         this.message = <any>Object.values(message);
       }
     )
+    //
 
     this.roomsearch = new FormGroup({
       checkin: new FormControl(' '),
@@ -66,6 +69,9 @@ export class AppComponent implements OnInit {
       rooms => {
         console.log(Object.values(rooms)[0]);
         this.rooms = <Room[]>Object.values(rooms)[0];
+        //Task B2
+        this.rooms.forEach( room => { room.priceCAD = room.price; room.priceEUR = room.price})
+        //
       }
     );
   }
@@ -113,6 +119,10 @@ export interface Room {
   id: string;
   roomNumber: string;
   price: string;
+  //Task B2
+  priceEUR:string;
+  priceCAD:string;
+  //
   links: string;
 
 }
