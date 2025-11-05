@@ -36,6 +36,10 @@ export class AppComponent implements OnInit {
   }
   //
 
+  //Task B3.B
+  announcePresentation$!: Observable<string>;
+  //
+
   ngOnInit() {
 
     // Task B1.B
@@ -45,6 +49,10 @@ export class AppComponent implements OnInit {
         this.message = <any>Object.values(message);
       }
     )
+    //
+
+    // Task B3.B
+    this.announcePresentation$ = this.httpClient.get(this.baseURL + '/presentation', {responseType: 'text'} )
     //
 
     this.roomsearch = new FormGroup({
