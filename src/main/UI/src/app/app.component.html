@@ -13,9 +13,6 @@
     <nav id="nav" style="position: relative; top: 0; left: 0; bottom: auto; right: auto; width: 100%;">
       <div class="navbar">
         <div class="brand"><a href="/#welcome">Landon <span>Hotel</span></a></div>
-        <!--Task B1.B-->
-        <div class="brand">{{ message }}</div>
-        <!-- -->
       </div><!-- navbar -->
     </nav>
   </div>
@@ -23,9 +20,14 @@
 <main id="wrapper">
   <div class="scene" id="welcome">
     <article class="content">
+      <!--Task B1.B-->
+      <div class="scene" id="presentation">
+        <h1>{{message}}</h1>
+      </div>
+      <!-- -->
       <!--Task B3.B -->
       <div class="scene" id="presentation">
-        <h1>{{ announcePresentation$ | async }}</h1>
+        <h1>{{announcePresentation$|async}}</h1>
       </div>
       <br><br>
       <!-- -->
